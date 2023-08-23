@@ -1,1 +1,0 @@
-https://github.com/kyu08/fzf-make/issues/33
