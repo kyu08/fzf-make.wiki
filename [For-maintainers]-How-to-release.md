@@ -1,3 +1,3 @@
-1. Run `make upgrade-and-build-release-binary` locally to update version of `cargo.toml` and merge into commit & main
-1. Create release on GitHub
-1. GitHub Actions runs `cargo publish` and update brew formula
+1. Run `make bump-fzf-make-version` locally to update version of `cargo.toml`
+1. Create PR and merge into main
+1. Create release on GitHub (GitHub Actions runs `cargo publish` and update brew formula automatically)
